@@ -14,7 +14,7 @@ STUDENT_ID NAME MARK1 MARK2 MARK3 MARK4 MARK5
 2. **Student ID**: Must be alphanumeric (no special characters), must be unique
 3. **Name**: 
    - For single-word names: Just write the name directly
-   - For names with spaces: Enclose in double quotes (e.g., `"John Doe"`)
+   - For names with spaces: Enclose in double quotes (e.g., `"Veto clove"`)
 4. **Marks**: Five space-separated integers (0-100) representing marks in 5 subjects
 
 ### Examples:
@@ -66,4 +66,5 @@ The program generates `student_results.txt` with:
 
 ### Passing Criteria:
 - Minimum 50% in each subject to pass
+
 
